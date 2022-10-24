@@ -4,7 +4,7 @@
  <summary>Week 1</summary>
 
 ### Maandag
-
+[Maandag 24-10](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-1---Maandag)
 ### Dinsdag
 
 ### Woensdag

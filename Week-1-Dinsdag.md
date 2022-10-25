@@ -40,7 +40,7 @@ const lowercased = data.map(name => name.toLowerCase());
 console.log(lowercased)
 }
 
-convertArrayStringsToNumbers();
+convertArrayStringsToNumbers(); // Uitkomst: ["Robert","Vincent","Laura","Cas","Wimer","Roos"]
 ```
 
 ### Opdracht 3

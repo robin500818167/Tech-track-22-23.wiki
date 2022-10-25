@@ -22,4 +22,25 @@ convertArrayStringsToNumbers(); // Uitkomst: [1,2,3,4,5]
 ```
 ### Opdracht 2
 
+```
+const data = [
+	"robert",
+	"vincent",
+	"lAuRa",
+	"Cas",
+	"wIMER",
+	"rOOs"
+];
+
+function convertArrayStringsToNumbers() {
+const lowercased = data.map(name => name.toLowerCase());
+      for(var i = 0 ; i < lowercased.length ; i++){
+        lowercased[i] = lowercased[i].charAt(0).toUpperCase()+ lowercased[i].substr(1);
+    } 
+console.log(lowercased)
+}
+
+convertArrayStringsToNumbers();
+```
+
 ### Opdracht 3

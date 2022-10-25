@@ -80,7 +80,7 @@ function transformArrOfObj() {
      delete element[del];
     //eerste letter wordt een hoofdletter de rest niet
     element.name = element.name.charAt(0).toUpperCase() + element.name.slice(1).toLowerCase();
-    //van alle leeftijden strings maken
+    //van alle leeftijden ints maken
     element.age = parseInt(element.age, 10);
     });
 // sorteren op leeftijd  

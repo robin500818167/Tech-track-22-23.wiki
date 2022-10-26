@@ -6,7 +6,7 @@
 ### Maandag
 [Schoonmaken code](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-1---Maandag)
 ### Dinsdag
-[Opdrachten](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-1-Dinsdag)
+[Opdrachten](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-1---Dinsdag)
 ### Woensdag
 
 ### Donderdag
@@ -20,7 +20,7 @@
 ### Maandag
 
 ### Dinsdag
-
+[Api keuze](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-2---Dinsdag)
 ### Woensdag
 
 ### Donderdag

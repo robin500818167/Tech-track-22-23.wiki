@@ -8,7 +8,7 @@
 ### Dinsdag
 [Opdrachten](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-1---Dinsdag)
 ### Woensdag
-
+[SVG les](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-1---Woensdag)
 ### Donderdag
 
 ### Vrijdag

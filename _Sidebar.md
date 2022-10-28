@@ -12,6 +12,7 @@
 ### Donderdag
 [Opdrachten](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-1---Donderdag)
 ### Vrijdag
+[Import & Export, Functional programming en map/filter/reduce](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-1---Vrijdag)
 
 </details>
 <details>

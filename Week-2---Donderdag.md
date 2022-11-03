@@ -94,3 +94,6 @@ De path is groot, maar omdat het blaadje vrij uitgebreid is is dat geen verrassi
 
 ### Use
 Door het gebruik van uses hoef ik niet elke keer dat mega path er weer opnieuw in te zetten, maar geef ik de path een id en die gebruik ik in de use als een href. De class in de use is voor de animatie en de transform bevat translate en rotate. Translate is om het blaadje op de pagina te positioneren. De rotate is om alle blaadjes net even anders te draaien. Dit zorgde uiteindelijk voor heel veel werk want de draaicirkel van de SVG zit niet in het midden waardoor de draaicirkel heel groot is. 
+
+## Resultaat
+![ACBackground](https://github.com/robin500818167/Tech-track-22-23/blob/main/images/banner.svg)

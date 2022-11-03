@@ -19,7 +19,7 @@
  <summary>Week 2</summary>
 
 ### Maandag
-
+[Boilerplate en svg](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-2---Maandag)
 ### Dinsdag
 [Api keuze](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-2---Dinsdag)
 ### Woensdag

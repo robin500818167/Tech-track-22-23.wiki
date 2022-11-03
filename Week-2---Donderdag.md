@@ -1,6 +1,21 @@
 # API
 Ik heb de API waar ik mee wilde werken gedownload en dat is dan een JSON-bestand. Die staat al gefetcht in mijn project. Heb er verder nog niet wat uit gehaald want dat snap ik nog niet helemaal.
 
+## Route
+De route in de api is als volgt 
+`paths -> /v1/fish/{fishID}`
+
+Maar als ik in de log zeg 
+`data.paths./v1/fish/{fishID}`
+
+Krijg ik deze error:
+`main.js:12 Uncaught ReferenceError: fish is not defined
+    at main.js:12:27`
+
+Dus het is mijn niet helemaal duidelijk hoe je die routes legt binnen een api. 
+
+`data.paths` haalt verder wel alle objecten op, maar daar blijft het dus bij.
+
 # Background
 Mijn meeste uren heb ik zitten in de achtergrond van de SVG. Dat was een behoorlijk uitzoek werk. Aller eerst heb ik me rot gezocht naar een manier om de SVG in code kleiner te maken en achteraf realiseerde ik me dat ik SVG ook in illustrator kleiner kon maken... Daarna bleek er een line-stroke op te zitten die erg dik was waardoor de nerfjes in het blad niet meer zichtbaar waren. Vervolgens moesten er voor mijn achtergrond Achttien rijen aan blaadjes komen. 
 

@@ -27,7 +27,7 @@
 ### Donderdag
 [API & Achtergrond](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-2---Donderdag)
 ### Vrijdag
-
+[Basis project](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-2---Vrijdag)
 </details>
 <details>
  <summary>Week 3</summary>

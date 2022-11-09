@@ -33,7 +33,7 @@
  <summary>Week 3</summary>
 
 ### Maandag
-
+[D3 introductie](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-3---Maandag)
 ### Dinsdag
 
 ### Woensdag

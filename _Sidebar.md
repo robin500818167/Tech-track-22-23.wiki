@@ -23,7 +23,7 @@
 ### Dinsdag
 [Api keuze](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-2---Dinsdag)
 ### Woensdag
-
+[Cas Obdam](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-2---Woensdag)
 ### Donderdag
 [API & Achtergrond](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-2---Donderdag)
 ### Vrijdag

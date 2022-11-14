@@ -41,7 +41,7 @@
 ### Donderdag
 [Eigen D3](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-3---Donderdag)
 ### Vrijdag
-
+[D3 advanced](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-3---Vrijdag)
 </details>
 <details>
  <summary>Week 4</summary>

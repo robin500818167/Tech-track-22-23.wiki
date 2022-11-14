@@ -39,7 +39,7 @@
 ### Woensdag
 [Wimmer Hazenberg](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-3---Woensdag)
 ### Donderdag
-
+[Eigen D3](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-3---Donderdag)
 ### Vrijdag
 
 </details>

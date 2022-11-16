@@ -49,7 +49,7 @@
 ### Dinsdag
 [Oh snap!](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-4---Dinsdag)
 ### Woensdag
-
+[Roos Verkade](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-4---Woensdag)
 ### Donderdag
 
 ### Vrijdag

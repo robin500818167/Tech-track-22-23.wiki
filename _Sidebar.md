@@ -51,7 +51,7 @@
 ### Woensdag
 [Roos Verkade](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-4---Woensdag)
 ### Vrijdag
-
+[Api probleem](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-4---Vrijdag)
 </details>
 <details>
  <summary>Week 5</summary>

@@ -1,0 +1,5 @@
+# Variabele in API URL
+Vandaag probeerde ik om van de API-URL een deel een variabele te maken. Dit omdat als ik op een ander soort dier klik ik ook andere data wil zien. Alleen ging dit nog niet helemaal soepel. Ik ben erg lang bezig geweest met het juist importeren en exporteren van de files en daarin dus functies en variabelen. Alleen nu zit ik met het probleem dat de variabele die ik aanmaak met een default zodat de pagina hoe dan ook iets van informatie toont. Als ik die variabele aanpas dat hij dat niet mee pakt en als ik die variabele op een andere pagina log dat hij de hele functie om die ene variabele heen mee logt. 
+
+## Animatie
+Ook heb ik gekeken naar of het mogelijk was om de barchart als een soort water omhoog te laten komen. Ik kan daar bijna niets over vinden behalve [Liquid Fill ](http://bl.ocks.org/brattonc/5e5ce9beee483220e2f6), maar die code ging me even mijn pet te boven. Dus animatie laat ik nu even voor wat het is en wil me graag focussen op mijn data aanpassen. 

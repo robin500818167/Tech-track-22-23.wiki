@@ -63,7 +63,7 @@
 ### Woensdag
 [Aanpassingen API](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-5---Woensdag)
 ### Vrijdag
-
+[Documentatie en Vercel](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-5---Vrijdag)
 </details>
 <details>
  <summary>Week 6</summary>

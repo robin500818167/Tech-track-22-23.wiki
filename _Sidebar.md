@@ -59,11 +59,9 @@
 ### Maandag
 [API en Barchart](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-5---Maandag)
 ### Dinsdag
-[Variabele in url](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-5---Dinsdag)
+[Variabele in URL](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-5---Dinsdag)
 ### Woensdag
-
-### Donderdag
-
+[Aanpassingen API](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-5---Woensdag)
 ### Vrijdag
 
 </details>

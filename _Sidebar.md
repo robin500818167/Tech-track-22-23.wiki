@@ -68,10 +68,8 @@
 <details>
  <summary>Week 6</summary>
 
-### Maandag
-
 ### Dinsdag
-
+[Filter](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-6---Dinsdag)
 ### Woensdag
 
 ### Donderdag

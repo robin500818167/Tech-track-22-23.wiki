@@ -1,0 +1,2 @@
+# Filter
+Ik ben sinds gister bezig geweest met een filter zetten in mijn d3 grafiek. Ik heb gekeken naar het voorbeeld van Vincent tijdens de les een paar weken geleden. Ik vond de les vrij duidelijk (net zoals alle d3 lessen), maar in praktijk blijkt dat altijd weer veel lastiger. Ik had de ene foutmelding na de ander. Ik ga hier morgen in de les naar vragen, want ik kom hier zelf niet uit. 

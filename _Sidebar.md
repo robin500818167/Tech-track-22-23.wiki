@@ -73,7 +73,7 @@
 ### Woensdag
 [Juiste filter](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-6---Woensdag)
 ### Donderdag
-
+[Puntjes op de i](https://github.com/robin500818167/Tech-track-22-23/wiki/Week-6---Donderdag)
 ### Conclusie
 
 </details>

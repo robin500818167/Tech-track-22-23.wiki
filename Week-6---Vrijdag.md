@@ -1,0 +1,6 @@
+# Conclusie
+## Terugblik
+Ik had echt veel zin in dit vak en het leek me ook best aardig te doen. Al vrij snel liep ik van het ene struikelblok tegen het andere struikelblok aan. Continu als ik iets bedacht had gingen er aantal dagen overheen voordat het eindelijk opgelost was. En meestal onderschatte ik het dan ook. Uiteindelijk elke keer bijna een uur met een docent er naar moeten kijken terwijl ik dacht dat het zo opgelost zou moeten zijn. Dit demotiveerde mega-erg. Uiteindelijk leer je van die fouten ook wel weer een hoop maar ik had hier zonder hulp nooit zelf uitgekomen. 
+
+## Trots
+Voor mezelf vind ik het al een prestatie hoe ik de motivatie heb gehouden dit blok van begin tot eind te volgen. Dat ging vorig jaar wel anders namelijk. Daarnaast heb ik nu een kijkje kunnen nemen in het gebruik van D3. Ik vond het interessant en leek tijdens de lessen een ook vrij duidelijke library. Uiteindelijk omdat er zoveel mee mogelijk is, heb je ook half geen idee wat je er allemaal mee kunt. Ook SVG was vrij nieuw voor mij en dat vond ik ook echt kei-interessant. Daarom ben ik ook los gegaan op mijn achtergrond met SVG. 
